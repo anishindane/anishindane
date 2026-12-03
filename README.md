@@ -1,205 +1,85 @@
-<!--
-    ANISH INDANE | ULTIMATE CYBERPUNK DEVELOPER PROFILE
-    Replace anishindane and Anish Indane with your actual usernames.
--->
+# 🛡️ ANISH INDANE
 
-<div align="center">
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00FF88&center=true&vCenter=true&width=600&lines=Aspiring+Cybersecurity+Engineer;B.Tech+CSE+Student;Developer+%7C+Tech+Enthusiast;Learning+to+Secure+the+Digital+World](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=00FF88\&center=true\&vCenter=true\&width=600\&lines=Aspiring+Cybersecurity+Engineer;B.Tech+CSE+Student;Developer+%7C+Tech+Enthusiast;Learning+to+Secure+the+Digital+World)" alt="Typing SVG" /> \</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050816,40:111C44,75:5425A8,100:00E5FF&text=ANISH&fontColor=FFFFFF&fontSize=75&fontAlignY=38&desc=CODE.%20CREATE.%20CONQUER.&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="ANISH INDANE Cyberpunk Header"/>
-
-<a href="https://github.com/anishindane">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=650&height=55&lines=B.Tech+CSE+Student+%F0%9F%8E%93;Aspiring+Software+Engineer+%F0%9F%92%BB;Python+%7C+JavaScript+%7C+Web+Development;Building+the+Future%2C+One+Line+at+a+Time+%E2%9A%A1" alt="Animated Introduction"/>
-</a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/STATUS-ONLINE-00FF9C?style=for-the-badge&labelColor=050816" alt="Online Status"/>
-<img src="https://img.shields.io/badge/ROLE-STUDENT%20%2F%20DEVELOPER-00E5FF?style=for-the-badge&labelColor=050816" alt="Developer Role"/>
-<img src="https://img.shields.io/badge/MODE-BUILDING%20THE%20FUTURE-BD00FF?style=for-the-badge&labelColor=050816" alt="Building the Future"/>
-
-<br/><br/>
-
-**Welcome to my digital universe.**  
-*Where curiosity meets code, and ideas become reality.*
-
-[ ABOUT ME ](#-who-am-i) •
-[ TECH STACK ](#-tech-stack) •
-[ PROJECTS ](#-featured-projects) •
-[ GITHUB STATS ](#-github-dashboard) •
-[ CONNECT ](#-connect-with-me)
-
-</div>
+\<p align="center">   \<img src="[https://img.shields.io/badge/CYBERSECURITY-00FF88?style=for-the-badge&logo=hackthebox&logoColor=black](https://img.shields.io/badge/CYBERSECURITY-00FF88?style=for-the-badge\&logo=hackthebox\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/DEVELOPER-111111?style=for-the-badge&logo=github&logoColor=00FF88](https://img.shields.io/badge/DEVELOPER-111111?style=for-the-badge\&logo=github\&logoColor=00FF88)" />   \<img src="[https://img.shields.io/badge/LEARNER-111111?style=for-the-badge&logo=bookstack&logoColor=00FF88](https://img.shields.io/badge/LEARNER-111111?style=for-the-badge\&logo=bookstack\&logoColor=00FF88)" /> \</p>
 
 ---
 
-## 🖥️ WHO AM I?
+### `whoami`
 
 ```python
-class Developer:
+class AnishIndane:
     def __init__(self):
         self.name = "Anish Indane"
-        self.role = "B.Tech CSE Student"
-        self.goal = "Aspiring Software Engineer"
-        self.languages = ["Python", "JavaScript", "HTML", "CSS"]
+        self.education = "B.Tech CSE"
+        self.role = "Aspiring Cybersecurity Engineer"
         self.interests = [
+            "Cybersecurity",
             "Software Development",
-            "Web Technologies",
-            "Artificial Intelligence",
-            "Problem Solving"
+            "Ethical Hacking",
+            "Technology"
         ]
-        self.mindset = "Learn. Build. Improve. Repeat."
+        self.currently_learning = [
+            "Data Structures & Algorithms",
+            "Cybersecurity Fundamentals",
+            "Programming"
+        ]
 
-    def introduce(self):
-        return "Turning ideas into code and code into reality."
-
-me = Developer(anishindane)
-print(me.introduce(anishindane))
+    def motto(self):
+        return "Learn. Build. Secure. Repeat."
 ```
 
-- 🎓 Pursuing **B.Tech in Computer Science Engineering**.
-- 💻 Exploring software engineering, web development, and programming.
-- 🐍 Writing Python and experimenting with JavaScript.
-- 🌐 Building websites with HTML, CSS, and JavaScript.
-- 🧠 Constantly learning new concepts and sharpening my problem-solving skills.
-- 🚀 My mission: build useful projects, develop real-world skills, and grow into an exceptional software engineer.
+### `tech_stack`
 
-> ⚡ I don't just want to use technology. I want to understand it, build with it, and create something meaningful.
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,c,html,css,js,mysql,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=python,java,c,html,css,js,mysql,git,github,vscode\&theme=dark)" />
+\</p>
 
----
+### `current_mission`
 
-## ⚡ TECH STACK
+- 🔐 Exploring cybersecurity and ethical hacking.
+- 💻 Improving programming and problem-solving skills.
+- 🧠 Learning DSA, OOP and DBMS.
+- 🚀 Building practical software development projects.
+- 🎯 Working towards becoming a skilled cybersecurity engineer.
 
-<div align="center">
+### `featured_project`
 
-### 🌐 Web Development
+**Online Examination System**
 
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML CSS JavaScript"/>
+A software project focused on creating an online examination experience with digital assessments and result management.
 
-### 🐍 Programming
+### `github_stats`
 
-<img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python"/>
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF88&icon_color=00FF88](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=chartreuse-dark\&hide_border=true\&bg_color=0D1117\&title_color=00FF88\&icon_color=00FF88)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF88](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=chartreuse-dark\&hide_border=true\&bg_color=0D1117\&title_color=00FF88)" />
+\</p>
 
-### 🛠️ Developer Tools
+\<p align="center">
+&#x20; \<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=dark&hide_border=true&background=0D1117&ring=00FF88&fire=00FF88&currStreakLabel=00FF88](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME\&theme=dark\&hide_border=true\&background=0D1117\&ring=00FF88\&fire=00FF88\&currStreakLabel=00FF88)" />
+\</p>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git GitHub VS Code"/>
+### `connect_with_me`
 
-</div>
-
-### 🧬 My Developer Toolkit
-
-| Technology | Purpose |
-|:---|:---|
-| 🟠 HTML5 | Structuring web pages |
-| 🔵 CSS3 | Styling and responsive layouts |
-| 🟡 JavaScript | Interactive web experiences |
-| 🐍 Python | Programming and problem-solving |
-| 🔧 Git | Version control |
-| 🐙 GitHub | Collaboration and project hosting |
-| 💻 VS Code | Development environment |
-
-*My skills are continuously evolving as I learn, practise, and build.*
+\<p align="left">
+&#x20; \<a href="[https://github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00FF88](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge\&logo=github\&logoColor=00FF88)" />
+&#x20; \</a>
+&#x20; \<!-- Add your LinkedIn URL here -->
+\</p>
 
 ---
 
-## 🚀 FEATURED PROJECTS
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=00FF88&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=00FF88\&height=100\&section=footer)" />
+\</p>
 
-<div align="center">
+\<p align="center">
+&#x20; \<i>"The quieter you become, the more you can hear."\</i>
+\</p>
 
-<a href="https://github.com/anishindane?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE-MY%20PROJECTS-00E5FF?style=for-the-badge&logo=github&logoColor=white&labelColor=050816" alt="Explore Projects"/>
-</a>
-
-</div>
-
-### 🔥 Things I Want to Build
-
-- 🌌 **Futuristic Portfolio** — A sleek developer portfolio with animations and interactive elements.
-- 🌐 **Creative Web Applications** — Responsive websites with modern UI and useful features.
-- 🐍 **Python Projects** — Automation tools, practical utilities, and programming experiments.
-- 🤖 **AI-Powered Applications** — Exploring ways to combine software development with AI.
-
-**Currently building my journey, one project at a time.**
-
-> 📌 Visit my repositories to explore my actual projects as I publish them.
-
----
-
-## 📊 GITHUB DASHBOARD
-
-<div align="center">
-
-<a href="https://github.com/anishindane">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=anishindane&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&icon_color=BD00FF&text_color=FFFFFF&rank_icon=github" alt="GitHub Statistics"/>
-</a>
-
-<a href="https://github.com/anishindane">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anishindane&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&text_color=FFFFFF" alt="Top Programming Languages"/>
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/anishindane">
-<img src="https://streak-stats.demolab.com?user=anishindane&theme=tokyonight&hide_border=true&background=050816&ring=00E5FF&fire=BD00FF&currStreakLabel=00E5FF" alt="GitHub Contribution Streak"/>
-</a>
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=anishindane&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=4" alt="GitHub Profile Trophies"/>
-
-</div>
-
----
-
-## 🌌 CONTRIBUTION UNIVERSE
-
-<div align="center">
-
-<a href="https://github.com/anishindane">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=anishindane&bg_color=050816&color=00E5FF&line=BD00FF&point=FFFFFF&area=true&hide_border=true&custom_title=MY%20CODING%20ACTIVITY" width="100%" alt="GitHub Contribution Activity Graph"/>
-</a>
-
-</div>
-
----
-
-## 🧠 CURRENT MISSION
-
-```text
-[01]  Strengthen programming fundamentals
-[02]  Improve Python and JavaScript skills
-[03]  Build responsive and interactive websites
-[04]  Create projects that solve real problems
-[05]  Learn data structures and algorithms
-[06]  Explore AI and modern software technologies
-[07]  Become a skilled software engineer
-```
-
-**Mission status:** In progress. Always learning. Always building. ⚡
-
----
-
-## 🌐 CONNECT WITH ME
-
-<div align="center">
-
-<a href="https://github.com/anishindane">
-<img src="https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=00E5FF" alt="GitHub"/>
-</a>
-
-<a href="https://www.linkedin.com/in/anish-indane-90367a37b/">
-<img src="https://img.shields.io/badge/LinkedIn-050816?style=for-the-badge&logo=linkedin&logoColor=00E5FF" alt="LinkedIn"/>
-</a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:00E5FF,50:5425A8,100:050816" width="100%" alt="Footer"/>
-
-### `01000001 01101110 01101001 01110011 01101000`
-
-**Thanks for visiting my profile!**
-
-⭐ Explore my repositories • 💻 Build something amazing • 🚀 Keep growing
-
-<sub>Designed with curiosity, powered by code, driven by ambition.</sub>
-
-</div>
+\<p align="center">
+&#x20; \<b>⚡ LEARN • BUILD • SECURE ⚡\</b>
+\</p>
