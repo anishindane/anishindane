@@ -1,31 +1,133 @@
-# 💫 About Me:
-Name       : Anish Indane<br>Studying   : B.Tech CSE (1st year) @ ITM Skills University<br>Interests  : Cybersecurity, Ethical Hacking, Python, AI, IoT<br>Mission    : Understand how systems break, so I can learn to secure them
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=%3E+whoami+%E2%86%92+Anish+Indane;%3E+B.Tech+CSE+%7C+Cybersecurity+Enthusiast;%3E+Learning.+Breaking.+Defending.;%3E+Hack+the+planet+(ethically)+%F0%9F%94%90" alt="Typing SVG" />
+</h1>
 
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Anish Indane) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Anish Indane) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:anishsachinindane@gmail.com) 
-
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![OpenStack](https://img.shields.io/badge/Openstack-%23f01742.svg?style=for-the-badge&logo=openstack&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Uber](https://img.shields.io/badge/Uber-%23000000.svg?style=for-the-badge&logo=Uber&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Prezi](https://img.shields.io/badge/Prezi-%23000000.svg?style=for-the-badge&logo=Prezi&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=anishindane&theme=gotham&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=anishindane&theme=gotham&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=anishindane&theme=gotham&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=anishindane&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=anishindane&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<p align="center">
+  <img src="https://img.shields.io/badge/status-learning-00FF41?style=for-the-badge&logo=hackthebox&logoColor=black" />
+  <img src="https://img.shields.io/badge/focus-cybersecurity-black?style=for-the-badge&logo=kalilinux&logoColor=00FF41" />
+  <img src="https://img.shields.io/badge/year-1st_year_B.Tech-black?style=for-the-badge&logoColor=00FF41" />
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=anishindane&icon=0&color=0)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/anish_indane) [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/Anish Indane) 
+## 🖥️ `~/about-me`
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+```bash
+anish@itm:~$ cat about.txt
+
+Name       : Anish Indane
+Studying   : B.Tech CSE (1st year) @ ITM Skills University
+Location   : Thane, Maharashtra, India
+Interests  : Cybersecurity, Ethical Hacking, Python, AI, IoT
+Mission    : Understand how systems break, so I can learn to secure them
+```
+
+---
+
+## 🎯 `~/current-focus`
+
+```bash
+anish@itm:~$ ls focus/
+
+[✓] Python scripting and automation
+[✓] Networking and Linux fundamentals
+[~] Ethical hacking basics
+[~] Web security (OWASP Top 10)
+[~] HackerRank Python (Basic) certification
+[ ] CTFs (TryHackMe / HackTheBox)
+[ ] Bug bounty (someday)
+```
+
+> `[✓]` doing it  `[~]` in progress  `[ ]` on the roadmap
+
+---
+
+## 🧰 `~/toolkit`
+
+![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00FF41)
+![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=00FF41)
+![Bash](https://img.shields.io/badge/Bash-0D1117?style=for-the-badge&logo=gnubash&logoColor=00FF41)
+![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=00FF41)
+![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=00FF41)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=00FF41)
+![OpenCV](https://img.shields.io/badge/OpenCV-0D1117?style=for-the-badge&logo=opencv&logoColor=00FF41)
+
+**Exploring:** Kali Linux · Wireshark · Nmap · Burp Suite · Metasploit
+
+---
+
+## 🚀 `~/projects`
+
+| 📁 Project | 📝 Description | ⚙️ Tech |
+|---|---|---|
+| 🖐️ **Hand Gesture Mouse** | Control the mouse with hand gestures via webcam | Python, OpenCV, MediaPipe |
+| 🥗 **Recipe Finder** | Veg recipe search with favourites using a meal API | HTML, CSS, JS |
+| 🤖 **AI Tool Comparison** | Compares AI tool responses to identical prompts | HTML5, CSS3 |
+| 🏫 **College Info Website** | Multi-section college webpage from scratch | HTML, CSS |
+
+> 🔗 Add repo links once uploaded.
+
+---
+
+## 🏴‍☠️ `~/ctf-progress`
+
+<p align="center">
+  <a href="https://tryhackme.com/p/YOUR_THM_USERNAME"><img src="https://img.shields.io/badge/TryHackMe-0D1117?style=for-the-badge&logo=tryhackme&logoColor=00FF41" /></a>
+  <a href="https://app.hackthebox.com/profile/YOUR_HTB_ID"><img src="https://img.shields.io/badge/HackTheBox-0D1117?style=for-the-badge&logo=hackthebox&logoColor=00FF41" /></a>
+</p>
+
+```bash
+anish@itm:~$ ./progress.sh
+
+Platform      Rooms/Machines   Current Path / Focus
+------------  ---------------  ------------------------------
+TryHackMe     0                Pre Security  (update me!)
+HackTheBox    0                Starting Point (update me!)
+```
+
+**Update this section as you go:** change the numbers, and add a short write-up link for anything you solve.
+
+| 🗓️ Date | 🎯 Room / Machine | 🧠 What I learned | 📝 Write-up |
+|---|---|---|---|
+| _soon_ | _first room_ | _key takeaway_ | _link_ |
+
+---
+
+## 📊 `~/stats`
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9" />
+</p>
+
+---
+
+## 🔐 `~/principles`
+
+```python
+def my_security_mindset():
+    ethical = True
+    while learning:
+        practice(legally=True, on="own labs / CTFs / authorised targets")
+        share_knowledge()
+        stay_curious()
+    return "Secure by design"
+```
+
+---
+
+## 📡 `~/contact`
+
+```bash
+anish@itm:~$ ./connect.sh
+
+[+] LinkedIn : https://linkedin.com/in/YOUR_LINKEDIN
+[+] Email    : your.email@example.com
+[+] GitHub   : https://github.com/YOUR_GITHUB_USERNAME
+```
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,100:0D1117&height=100&section=footer" />
+</p>
+
+<p align="center"><i>"The only truly secure system is one that is powered off."</i></p>
