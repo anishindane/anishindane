@@ -1,189 +1,80 @@
-\<!--
-&#x20;   ANISH | ULTIMATE CYBERPUNK DEVELOPER PROFILE
-&#x20;   Replace YOUR_USERNAME and YOUR_LINKEDIN_USERNAME with your actual usernames.
-\-->
+\<h1 align="center">Hey there, I'm Anish 👋\</h1>
 
-\<div align="center">
+\<h3 align="center">💻 B.Tech CSE Student | Aspiring Software Engineer | Tech Enthusiast 🚀\</h3>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050816,40:111C44,75:5425A8,100:00E5FF&text=ANISH&fontColor=FFFFFF&fontSize=75&fontAlignY=38&desc=CODE.%20CREATE.%20CONQUER.&descAlignY=58&descSize=18&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=220\&color=0:050816,40:111C44,75:5425A8,100:00E5FF\&text=ANISH\&fontColor=FFFFFF\&fontSize=75\&fontAlignY=38\&desc=CODE.%20CREATE.%20CONQUER.\&descAlignY=58\&descSize=18\&animation=fadeIn)" width="100%" alt="Anish Cyberpunk Header"/>
-
-\<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=650&height=55&lines=B.Tech+CSE+Student+%F0%9F%8E%93;Aspiring+Software+Engineer+%F0%9F%92%BB;Python+%7C+JavaScript+%7C+Web+Development;Building+the+Future%2C+One+Line+at+a+Time+%E2%9A%A1](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=21\&duration=2800\&pause=900\&color=00E5FF\&center=true\&vCenter=true\&width=650\&height=55\&lines=B.Tech+CSE+Student+%F0%9F%8E%93;Aspiring+Software+Engineer+%F0%9F%92%BB;Python+%7C+JavaScript+%7C+Web+Development;Building+the+Future%2C+One+Line+at+a+Time+%E2%9A%A1)" alt="Animated Introduction"/>
-\</a>
-
-\<br/>
-
-\<img src="[https://img.shields.io/badge/STATUS-ONLINE-00FF9C?style=for-the-badge&labelColor=050816](https://img.shields.io/badge/STATUS-ONLINE-00FF9C?style=for-the-badge\&labelColor=050816)" alt="Online Status"/> \<img src="[https://img.shields.io/badge/ROLE-STUDENT%20%2F%20DEVELOPER-00E5FF?style=for-the-badge&labelColor=050816](https://img.shields.io/badge/ROLE-STUDENT%20%2F%20DEVELOPER-00E5FF?style=for-the-badge\&labelColor=050816)" alt="Developer Role"/> \<img src="[https://img.shields.io/badge/MODE-BUILDING%20THE%20FUTURE-BD00FF?style=for-the-badge&labelColor=050816](https://img.shields.io/badge/MODE-BUILDING%20THE%20FUTURE-BD00FF?style=for-the-badge\&labelColor=050816)" alt="Building the Future"/>
-
-\<br/>\<br/>
-
-**Welcome to my digital universe.**
-*Where curiosity meets code, and ideas become reality.*
-
-[ ABOUT ME ](#-who-am-i) •
-[ TECH STACK ](#-tech-stack) •
-[ PROJECTS ](#-featured-projects) •
-[ GITHUB STATS ](#-github-dashboard) •
-[ CONNECT ](#-connect-with-me)
-
-\</div>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;B.Tech+CSE+Student;Building+my+future+with+code;Learning+%7C+Building+%7C+Improving](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=600\&lines=Welcome+to+my+GitHub+Profile!;B.Tech+CSE+Student;Building+my+future+with+code;Learning+%7C+Building+%7C+Improving)" alt="Typing SVG" />
+\</p>
 
 ---
 
-## 🖥️ WHO AM I?
+## 🚀 About Me
 
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Anish"
-        self.role = "B.Tech CSE Student"
-        self.goal = "Aspiring Software Engineer"
-        self.languages = ["Python", "JavaScript", "HTML", "CSS"]
-        self.interests = [
-            "Software Development",
-            "Web Technologies",
-            "Artificial Intelligence",
-            "Problem Solving"
-        ]
-        self.mindset = "Learn. Build. Improve. Repeat."
-
-    def introduce(self):
-        return "Turning ideas into code and code into reality."
-
-me = Developer()
-print(me.introduce())
-```
-
-- 🎓 Pursuing **B.Tech in Computer Science Engineering**.
-- 💻 Exploring software engineering, web development, and programming.
-- 🐍 Writing Python and experimenting with JavaScript.
-- 🌐 Building websites with HTML, CSS, and JavaScript.
-- 🧠 Constantly learning new concepts and sharpening my problem-solving skills.
-- 🚀 My mission: build useful projects, develop real-world skills, and grow into an exceptional software engineer.
-
-> ⚡ I don't just want to use technology. I want to understand it, build with it, and create something meaningful.
+- 🎓 I'm a **B.Tech Computer Science Engineering student**.
+- 💻 I'm passionate about **software development and programming**.
+- 🌱 Currently learning, building projects, and improving my coding skills.
+- 🛠️ I work with **HTML, CSS, JavaScript, and Python**.
+- 🎯 My goal is to become a skilled software engineer and build impactful applications.
+- ⚡ I believe in learning by building and improving every day.
 
 ---
 
-## ⚡ TECH STACK
+## 💻 Tech Stack & Skills
 
-\<div align="center">
+### 🌐 Frontend Development
 
-### 🌐 Web Development
+\<p>   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5"/>   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3"/>   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript"/> \</p>
 
-\<img src="[https://skillicons.dev/icons?i=html,css,js&theme=dark](https://skillicons.dev/icons?i=html,css,js\&theme=dark)" alt="HTML CSS JavaScript"/>
+### 🐍 Programming Language
 
-### 🐍 Programming
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python"/>
+\</p>
 
-\<img src="[https://skillicons.dev/icons?i=python&theme=dark](https://skillicons.dev/icons?i=python\&theme=dark)" alt="Python"/>
+### 🛠️ Tools & Platforms
 
-### 🛠️ Developer Tools
-
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,vscode\&theme=dark)" alt="Git GitHub VS Code"/>
-
-\</div>
-
-### 🧬 My Developer Toolkit
-
-| Technology    | Purpose                           |
-| :------------ | :-------------------------------- |
-| 🟠 HTML5      | Structuring web pages             |
-| 🔵 CSS3       | Styling and responsive layouts    |
-| 🟡 JavaScript | Interactive web experiences       |
-| 🐍 Python     | Programming and problem-solving   |
-| 🔧 Git        | Version control                   |
-| 🐙 GitHub     | Collaboration and project hosting |
-| 💻 VS Code    | Development environment           |
-
-*My skills are continuously evolving as I learn, practise, and build.*
+\<p>   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" alt="Git"/>   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \<img src="[https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" alt="VS Code"/> \</p>
 
 ---
 
-## 🚀 FEATURED PROJECTS
+## 📌 What I'm Working On
 
-\<div align="center">
-
-\<a href="[https://github.com/YOUR_USERNAME?tab=repositories](https://github.com/YOUR_USERNAME?tab=repositories)"> \<img src="[https://img.shields.io/badge/EXPLORE-MY%20PROJECTS-00E5FF?style=for-the-badge&logo=github&logoColor=white&labelColor=050816](https://img.shields.io/badge/EXPLORE-MY%20PROJECTS-00E5FF?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=050816)" alt="Explore Projects"/> \</a>
-
-\</div>
-
-### 🔥 Things I Want to Build
-
-- 🌌 **Futuristic Portfolio** — A sleek developer portfolio with animations and interactive elements.
-- 🌐 **Creative Web Applications** — Responsive websites with modern UI and useful features.
-- 🐍 **Python Projects** — Automation tools, practical utilities, and programming experiments.
-- 🤖 **AI-Powered Applications** — Exploring ways to combine software development with AI.
-
-**Currently building my journey, one project at a time.**
-
-> 📌 Visit my repositories to explore my actual projects as I publish them.
+- 🌐 Developing responsive websites using HTML, CSS, and JavaScript.
+- 🐍 Practising Python programming and problem-solving.
+- 💡 Exploring new technologies and software development concepts.
+- 🚀 Building projects to turn ideas into reality.
 
 ---
 
-## 📊 GITHUB DASHBOARD
+## 📊 GitHub Stats
 
-\<div align="center">
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" />
+\</p>
 
-\<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)"> \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&icon_color=BD00FF&text_color=FFFFFF&rank_icon=github](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=050816\&title_color=00E5FF\&icon_color=BD00FF\&text_color=FFFFFF\&rank_icon=github)" alt="GitHub Statistics"/> \</a>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" /> \</p>
 
-\<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)"> \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=050816\&title_color=00E5FF\&text_color=FFFFFF)" alt="Top Programming Languages"/> \</a>
-
-\<br/>\<br/>
-
-\<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)"> \<img src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=050816&ring=00E5FF&fire=BD00FF&currStreakLabel=00E5FF](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight\&hide_border=true\&background=050816\&ring=00E5FF\&fire=BD00FF\&currStreakLabel=00E5FF)" alt="GitHub Contribution Streak"/> \</a>
-
-\<br/>\<br/>
-
-\<img src="[https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=4](https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME\&theme=algolia\&no-frame=true\&no-bg=true\&margin-w=8\&column=4)" alt="GitHub Profile Trophies"/>
-
-\</div>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
 
 ---
 
-## 🌌 CONTRIBUTION UNIVERSE
+## 🌐 Connect With Me
 
-\<div align="center">
-
-\<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)"> \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=050816&color=00E5FF&line=BD00FF&point=FFFFFF&area=true&hide_border=true&custom_title=MY%20CODING%20ACTIVITY](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME\&bg_color=050816\&color=00E5FF\&line=BD00FF\&point=FFFFFF\&area=true\&hide_border=true\&custom_title=MY%20CODING%20ACTIVITY)" width="100%" alt="GitHub Contribution Activity Graph"/> \</a>
-
-\</div>
-
----
-
-## 🧠 CURRENT MISSION
-
-```text
-[01]  Strengthen programming fundamentals
-[02]  Improve Python and JavaScript skills
-[03]  Build responsive and interactive websites
-[04]  Create projects that solve real problems
-[05]  Learn data structures and algorithms
-[06]  Explore AI and modern software technologies
-[07]  Become a skilled software engineer
-```
-
-**Mission status:** In progress. Always learning. Always building. ⚡
+\<p>
+&#x20; \<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+&#x20; \</a>
+\</p>
 
 ---
 
-## 🌐 CONNECT WITH ME
+## 💭 Developer Mindset
 
-\<div align="center">
+\<p align="center">   \<i>"Great software is built one line of code at a time."\</i> \</p>
 
-\<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)"> \<img src="[https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=00E5FF](https://img.shields.io/badge/GitHub-050816?style=for-the-badge\&logo=github\&logoColor=00E5FF)" alt="GitHub"/> \</a>
+\<p align="center">   ⭐ Thanks for visiting my profile! Feel free to explore my repositories and follow my coding journey. \</p>
 
-\<a href="[https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/)"> \<img src="[https://img.shields.io/badge/LinkedIn-050816?style=for-the-badge&logo=linkedin&logoColor=00E5FF](https://img.shields.io/badge/LinkedIn-050816?style=for-the-badge\&logo=linkedin\&logoColor=00E5FF)" alt="LinkedIn"/> \</a>
-
-\<br/>\<br/>
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:00E5FF,50:5425A8,100:050816](https://capsule-render.vercel.app/api?type=waving\&height=120\&section=footer\&color=0:00E5FF,50:5425A8,100:050816)" width="100%" alt="Footer"/>
-
-### `01000001 01101110 01101001 01110011 01101000`
-
-**Thanks for visiting my profile!**
-
-⭐ Explore my repositories • 💻 Build something amazing • 🚀 Keep growing
-
-\<sub>Designed with curiosity, powered by code, driven by ambition.\</sub>
-
-\</div>
+\<h3 align="center">💻 Keep Coding. Keep Building. Keep Growing. 🚀\</h3>
